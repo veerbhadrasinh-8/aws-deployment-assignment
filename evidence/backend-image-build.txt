@@ -1,0 +1,129 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 289B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 ...
+
+#3 [auth] library/python:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 7.8s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 64B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 509B done
+#5 DONE 0.0s
+
+#6 [1/5] FROM docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
+#6 resolve docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14 0.0s done
+#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 0B / 248B 0.2s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0B / 12.13MB 0.2s
+#6 sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 248B / 248B 0.3s done
+#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0B / 1.25MB 0.2s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0B / 29.93MB 0.2s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 1.05MB / 12.13MB 2.4s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 2.10MB / 12.13MB 3.6s
+#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.05MB / 1.25MB 4.1s
+#6 sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 1.25MB / 1.25MB 4.3s done
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 3.15MB / 12.13MB 4.7s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 4.19MB / 12.13MB 5.4s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 1.05MB / 29.93MB 5.3s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 5.24MB / 12.13MB 6.2s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 6.29MB / 12.13MB 6.9s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 7.34MB / 12.13MB 7.8s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 3.15MB / 29.93MB 8.6s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 8.39MB / 12.13MB 10.2s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 5.24MB / 29.93MB 12.5s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 9.44MB / 12.13MB 13.2s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 7.34MB / 29.93MB 15.3s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 10.49MB / 12.13MB 18.0s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 9.44MB / 29.93MB 18.8s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 11.53MB / 12.13MB 21.6s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 11.53MB / 29.93MB 22.5s
+#6 sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 12.13MB / 12.13MB 22.8s done
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 13.63MB / 29.93MB 25.4s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 15.73MB / 29.93MB 27.6s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 17.83MB / 29.93MB 29.7s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 19.92MB / 29.93MB 31.7s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 22.02MB / 29.93MB 33.8s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 24.12MB / 29.93MB 35.6s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 26.21MB / 29.93MB 37.8s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 28.31MB / 29.93MB 39.7s
+#6 sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 29.93MB / 29.93MB 41.5s done
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
+#6 extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b 0.6s done
+#6 DONE 42.1s
+
+#6 [1/5] FROM docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
+#6 extracting sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd 0.1s done
+#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964
+#6 extracting sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964 0.3s done
+#6 DONE 42.4s
+
+#6 [1/5] FROM docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
+#6 extracting sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158 done
+#6 DONE 42.5s
+
+#7 [2/5] WORKDIR /app
+#7 DONE 0.2s
+
+#8 [3/5] COPY requirements.txt .
+#8 DONE 0.0s
+
+#9 [4/5] RUN pip install --no-cache-dir -r requirements.txt && useradd --uid 10001 appuser
+#9 2.569 Collecting Flask==3.1.2 (from -r requirements.txt (line 1))
+#9 2.682   Downloading flask-3.1.2-py3-none-any.whl.metadata (3.2 kB)
+#9 2.746 Collecting gunicorn==23.0.0 (from -r requirements.txt (line 2))
+#9 2.770   Downloading gunicorn-23.0.0-py3-none-any.whl.metadata (4.4 kB)
+#9 2.806 Collecting blinker>=1.9.0 (from Flask==3.1.2->-r requirements.txt (line 1))
+#9 2.819   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+#9 2.874 Collecting click>=8.1.3 (from Flask==3.1.2->-r requirements.txt (line 1))
+#9 2.889   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#9 2.910 Collecting itsdangerous>=2.2.0 (from Flask==3.1.2->-r requirements.txt (line 1))
+#9 2.921   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+#9 2.966 Collecting jinja2>=3.1.2 (from Flask==3.1.2->-r requirements.txt (line 1))
+#9 2.983   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#9 3.126 Collecting markupsafe>=2.1.1 (from Flask==3.1.2->-r requirements.txt (line 1))
+#9 3.139   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#9 3.187 Collecting werkzeug>=3.1.0 (from Flask==3.1.2->-r requirements.txt (line 1))
+#9 3.220   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+#9 3.297 Collecting packaging (from gunicorn==23.0.0->-r requirements.txt (line 2))
+#9 3.353   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#9 3.462 Downloading flask-3.1.2-py3-none-any.whl (103 kB)
+#9 4.203 Downloading gunicorn-23.0.0-py3-none-any.whl (85 kB)
+#9 4.469 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+#9 4.487 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#9 4.589 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+#9 4.608 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#9 4.943 Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#9 5.091 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+#9 9.997 Downloading packaging-26.4-py3-none-any.whl (140 kB)
+#9 13.98 Installing collected packages: packaging, markupsafe, itsdangerous, click, blinker, werkzeug, jinja2, gunicorn, Flask
+#9 14.74 Successfully installed Flask-3.1.2 blinker-1.9.0 click-8.5.1 gunicorn-23.0.0 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 packaging-26.4 werkzeug-3.1.9
+#9 14.74 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#9 14.86 
+#9 14.86 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+#9 14.86 [notice] To update, run: pip install --upgrade pip
+#9 DONE 15.2s
+
+#10 [5/5] COPY app.py .
+#10 DONE 0.0s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 0.7s done
+#11 exporting manifest sha256:a63be6f6b002933b2124ab6b112bcb6b12dad10be82f57da6919ff3082595814 0.0s done
+#11 exporting config sha256:6baa824ca3c4c2f17e8a97adf71d8f4a0a8708498875f9fda039b85443713af9 done
+#11 exporting attestation manifest sha256:32ce261607c1618afb90ade714a90ba72f005825b77e84c0260dcd0ffe91f07e done
+#11 exporting manifest list sha256:ce0ef199cded52ac95b7882f0ceda3c97e6b54a19e8e4288da1f763c23811bf8 done
+#11 naming to docker.io/library/aws-assignment-backend:submission done
+#11 DONE 0.8s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/vrdd8yi27mv4266s22ivdtzcz

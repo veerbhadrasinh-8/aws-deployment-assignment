@@ -1,0 +1,2 @@
+PASS local Docker integration
+{"deployment":"docker-local","message":"Hello from Flask!"}

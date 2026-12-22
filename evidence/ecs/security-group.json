@@ -1,0 +1,40 @@
+{
+  "SecurityGroups": [
+    {
+      "GroupId": "sg-0b5e21e74a498bbe6",
+      "IpPermissionsEgress": [
+        {
+          "IpProtocol": "-1",
+          "UserIdGroupPairs": [],
+          "IpRanges": [
+            {
+              "CidrIp": "0.0.0.0/0"
+            }
+          ],
+          "Ipv6Ranges": [],
+          "PrefixListIds": []
+        }
+      ],
+      "VpcId": "vpc-0160673344647fd6c",
+      "SecurityGroupArn": "arn:aws:ec2:ap-south-1:967119056976:security-group/sg-0b5e21e74a498bbe6",
+      "OwnerId": "967119056976",
+      "GroupName": "assignment-ecs",
+      "Description": "HTTP frontend container only",
+      "IpPermissions": [
+        {
+          "IpProtocol": "tcp",
+          "FromPort": 3000,
+          "ToPort": 3000,
+          "UserIdGroupPairs": [],
+          "IpRanges": [
+            {
+              "CidrIp": "0.0.0.0/0"
+            }
+          ],
+          "Ipv6Ranges": [],
+          "PrefixListIds": []
+        }
+      ]
+    }
+  ]
+}

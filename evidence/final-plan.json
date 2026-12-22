@@ -1,0 +1,10 @@
+{
+  "accountId": "967119056976",
+  "accountPlanType": "FREE",
+  "accountPlanStatus": "ACTIVE",
+  "accountPlanRemainingCredits": {
+    "amount": 100.0,
+    "unit": "USD"
+  },
+  "accountPlanExpirationDate": "2027-06-22T15:34:34.405000+00:00"
+}

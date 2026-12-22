@@ -1,0 +1,193 @@
+[2J[01;01H[=3h[2J[01;01H[2J[01;01H[=3h[2J[01;01H[2J[01;01H[=3h[2J[01;01H[0m[35m[40m[2J[01;01H[=3h[2J[01;01H[0m[37m[40m  Booting `Amazon Linux (6.18.65-135.196.amzn2023.x86_64) 2023'
+
+
+[    2.533495] systemd[1]: Started systemd-journald.service - Journal Service.
+[    2.540155] device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+[    2.542922] device-mapper: uevent: version 1.0.3
+[    2.544543] fuse: init (API version 7.45)
+[    2.547777] device-mapper: ioctl: 4.50.0-ioctl (2025-04-28) initialised: dm-devel@lists.linux.dev
+[    2.607864] systemd-journald[1126]: Received client request to flush runtime journal.
+[    2.877203] RPC: Registered named UNIX socket transport module.
+[    2.877920] RPC: Registered udp transport module.
+[    2.878543] RPC: Registered tcp transport module.
+[    2.879197] RPC: Registered tcp-with-tls transport module.
+[    2.879936] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    3.009573] input: Power Button as /devices/platform/LNXPWRBN:00/input/input0
+[    3.021729] ena 0000:00:05.0: Elastic Network Adapter (ENA) v2.17.4g
+[    3.033434] i8042: PNP: PS/2 Controller [PNP0303:KBD,PNP0f13:MOU] at 0x60,0x64 irq 1,12
+[    3.034684] i8042: Warning: Keylock active
+[    3.035282] ena 0000:00:05.0: ENA device version: 0.10
+[    3.035860] ena 0000:00:05.0: ENA controller version: 0.0.1 implementation version 1
+[    3.039184] ACPI: button: Power Button [PWRF]
+[    3.039717] input: Sleep Button as /devices/platform/LNXSLPBN:00/input/input1
+[    3.040884] ACPI: button: Sleep Button [SLPF]
+[    3.042806] serio: i8042 KBD port at 0x60,0x64 irq 1
+[    3.043367] serio: i8042 AUX port at 0x60,0x64 irq 12
+[    3.123721] ena 0000:00:05.0: LLQ is not supported Fallback to host mode policy.
+[    3.137472] ena 0000:00:05.0: Elastic Network Adapter (ENA) found at mem 80400000, mac addr 02:ff:f8:9a:bb:f5
+[    3.158335] ena 0000:00:05.0 ens5: renamed from eth0
+[    3.203850] nvme nvme0: using unchecked data buffer
+[    3.381236] zram_generator::config[1709]: zram0: system has too much memory (913MB), limit is 800MB, ignoring.
+[    5.310819] cloud-init[1863]: Cloud-init v. 22.2.2 running 'init' at Tue, 22 Dec 2026 15:53:27 +0000. Up 5.28 seconds.
+[    5.388304] cloud-init[1863]: ci-info: ++++++++++++++++++++++++++++++++++++++Net device info++++++++++++++++++++++++++++++++++++++
+[    5.390138] cloud-init[1863]: ci-info: +--------+------+----------------------------+---------------+--------+-------------------+
+[    5.391845] cloud-init[1863]: ci-info: | Device |  Up  |          Address           |      Mask     | Scope  |     Hw-Address    |
+[    5.393550] cloud-init[1863]: ci-info: +--------+------+----------------------------+---------------+--------+-------------------+
+[    5.395261] cloud-init[1863]: ci-info: |  ens5  | True |       172.31.36.164        | 255.255.240.0 | global | 02:ff:f8:9a:bb:f5 |
+[    5.396956] cloud-init[1863]: ci-info: |  ens5  | True | fe80::ff:f8ff:fe9a:bbf5/64 |       .       |  link  | 02:ff:f8:9a:bb:f5 |
+[    5.398626] cloud-init[1863]: ci-info: |   lo   | True |         127.0.0.1          |   255.0.0.0   |  host  |         .         |
+[    5.400313] cloud-init[1863]: ci-info: |   lo   | True |          ::1/128           |       .       |  host  |         .         |
+[    5.402145] cloud-init[1863]: ci-info: +--------+------+----------------------------+---------------+--------+-------------------+
+[    5.403812] cloud-init[1863]: ci-info: ++++++++++++++++++++++++++++++Route IPv4 info++++++++++++++++++++++++++++++
+[    5.405372] cloud-init[1863]: ci-info: +-------+-------------+-------------+-----------------+-----------+-------+
+[    5.406846] cloud-init[1863]: ci-info: | Route | Destination |   Gateway   |     Genmask     | Interface | Flags |
+[    5.408305] cloud-init[1863]: ci-info: +-------+-------------+-------------+-----------------+-----------+-------+
+[    5.409777] cloud-init[1863]: ci-info: |   0   |   0.0.0.0   | 172.31.32.1 |     0.0.0.0     |    ens5   |   UG  |
+[    5.411310] cloud-init[1863]: ci-info: |   1   |  172.31.0.2 | 172.31.32.1 | 255.255.255.255 |    ens5   |  UGH  |
+[    5.412828] cloud-init[1863]: ci-info: |   2   | 172.31.32.0 |   0.0.0.0   |  255.255.240.0  |    ens5   |   U   |
+[    5.414294] cloud-init[1863]: ci-info: |   3   | 172.31.32.1 |   0.0.0.0   | 255.255.255.255 |    ens5   |   UH  |
+[    5.415803] cloud-init[1863]: ci-info: +-------+-------------+-------------+-----------------+-----------+-------+
+[    5.417320] cloud-init[1863]: ci-info: +++++++++++++++++++Route IPv6 info+++++++++++++++++++
+[    5.418559] cloud-init[1863]: ci-info: +-------+-------------+---------+-----------+-------+
+[    5.419813] cloud-init[1863]: ci-info: | Route | Destination | Gateway | Interface | Flags |
+[    5.421154] cloud-init[1863]: ci-info: +-------+-------------+---------+-----------+-------+
+[    5.422384] cloud-init[1863]: ci-info: |   0   |  fe80::/64  |    ::   |    ens5   |   U   |
+[    5.423673] cloud-init[1863]: ci-info: |   2   |    local    |    ::   |    ens5   |   U   |
+[    5.424912] cloud-init[1863]: ci-info: |   3   |  multicast  |    ::   |    ens5   |   U   |
+[    5.426178] cloud-init[1863]: ci-info: +-------+-------------+---------+-----------+-------+
+[    6.282817] cloud-init[1863]: Generating public/private ed25519 key pair.
+[    6.283980] cloud-init[1863]: Your identification has been saved in /etc/ssh/ssh_host_ed25519_key
+[    6.285258] cloud-init[1863]: Your public key has been saved in /etc/ssh/ssh_host_ed25519_key.pub
+[    6.286510] cloud-init[1863]: The key fingerprint is:
+[    6.287242] cloud-init[1863]: SHA256:8Cp0rMaAna6qp9m6Oo8pafC/RHcZzZITuYNKhvuGWIk root@ip-172-31-36-164.ap-south-1.compute.internal
+[    6.288888] cloud-init[1863]: The key's randomart image is:
+[    6.289672] cloud-init[1863]: +--[ED25519 256]--+
+[    6.290387] cloud-init[1863]: |        ..       |
+[    6.291097] cloud-init[1863]: |        .=       |
+[    6.291800] cloud-init[1863]: |   .  ..=.o      |
+[    6.292485] cloud-init[1863]: | o..o..oo=       |
+[    6.293161] cloud-init[1863]: |..+=o.+ S.       |
+[    6.293838] cloud-init[1863]: |E.+=.+ o         |
+[    6.294522] cloud-init[1863]: |.=.o* .          |
+[    6.295197] cloud-init[1863]: |=B+oo.           |
+[    6.295889] cloud-init[1863]: |^Booo.           |
+[    6.296620] cloud-init[1863]: +----[SHA256]-----+
+[    6.297315] cloud-init[1863]: Generating public/private ecdsa key pair.
+[    6.298236] cloud-init[1863]: Your identification has been saved in /etc/ssh/ssh_host_ecdsa_key
+[    6.299465] cloud-init[1863]: Your public key has been saved in /etc/ssh/ssh_host_ecdsa_key.pub
+[    6.300678] cloud-init[1863]: The key fingerprint is:
+[    6.301403] cloud-init[1863]: SHA256:NrmQjZbk4WRrlG1fRnAcAAq4axPnm3YTNhDqyJPgcMQ root@ip-172-31-36-164.ap-south-1.compute.internal
+[    6.303074] cloud-init[1863]: The key's randomart image is:
+[    6.303858] cloud-init[1863]: +---[ECDSA 256]---+
+[    6.304567] cloud-init[1863]: | . ..   ..o++.   |
+[    6.305249] cloud-init[1863]: |  E .. +   o.    |
+[    6.305945] cloud-init[1863]: | . o .O o   o    |
+[    6.306619] cloud-init[1863]: |o = oB O o o     |
+[    6.307292] cloud-init[1863]: |=+.= .@ S .      |
+[    6.307965] cloud-init[1863]: |.== .o+o o       |
+[    6.308646] cloud-init[1863]: | ... + o.        |
+[    6.309324] cloud-init[1863]: |    + o          |
+[    6.309996] cloud-init[1863]: |   . . .         |
+[    6.311449] cloud-init[1863]: +----[SHA256]-----+
+[    6.847033] cloud-init[1951]: Cloud-init v. 22.2.2 running 'modules:config' at Tue, 22 Dec 2026 15:53:29 +0000. Up 6.77 seconds.
+[    7.360452] cloud-init[1962]: Cloud-init v. 22.2.2 running 'modules:final' at Tue, 22 Dec 2026 15:53:29 +0000. Up 7.30 seconds.
+[    7.433400] cloud-init[1962]: + systemd-run --on-active=25m /sbin/shutdown -h now
+[    7.445620] cloud-init[1962]: Running timer as unit: run-rfc8198de3fb04c63b7e0cfac53529d46.timer
+[    7.446978] cloud-init[1962]: Will run service as unit: run-rfc8198de3fb04c63b7e0cfac53529d46.service
+[    7.448280] cloud-init[1962]: + mkdir -p /opt/assignment
+[    7.449935] cloud-init[1962]: + dnf install -y python3 python3-pip
+2026/12/22 15:53:30Z: Amazon SSM Agent v3.3.5828.0 is running
+2026/12/22 15:53:30Z: OsProductName: Amazon Linux
+2026/12/22 15:53:30Z: OsVersion: 2023
+[    9.698023] cloud-init[1962]: Amazon Linux 2023 repository                     74 MB/s |  96 MB     00:01
+
+
+Amazon Linux 2023.12.20261219
+Kernel 6.18.65-135.196.amzn2023.x86_64 on an x86_64 (-)
+
+ip-172-31-36-164 login: [  106.988623] cloud-init[1962]: Amazon Linux 2023 Kernel Livepatch repository   649 kB/s | 122 kB     00:00
+[  107.752056] cloud-init[1962]: Last metadata expiration check: 0:00:01 ago on Tue Dec 22 15:55:10 2026.
+[  117.922402] cloud-init[1962]: Package python3-3.9.25-1.amzn2023.0.12.x86_64 is already installed.
+[  118.711413] cloud-init[1962]: Dependencies resolved.
+[  119.196763] cloud-init[1962]: ================================================================================
+[  119.196911] cloud-init[1962]:  Package             Arch      Version                     Repository      Size
+[  119.197070] cloud-init[1962]: ================================================================================
+[  119.197233] cloud-init[1962]: Installing:
+[  119.197407] cloud-init[1962]:  python3-pip         noarch    21.3.1-2.amzn2023.0.22      amazonlinux    1.8 M
+[  119.197575] cloud-init[1962]: Installing weak dependencies:
+[  119.197737] cloud-init[1962]:  libxcrypt-compat    x86_64    4.4.33-7.amzn2023           amazonlinux     92 k
+[  119.197893] cloud-init[1962]: Transaction Summary
+[  119.197925] cloud-init[1962]: ================================================================================
+[  119.198114] cloud-init[1962]: Install  2 Packages
+[  119.198384] cloud-init[1962]: Total download size: 1.9 M
+[  119.199941] cloud-init[1962]: Installed size: 11 M
+[  119.201032] cloud-init[1962]: Downloading Packages:
+[  119.460150] cloud-init[1962]: (1/2): libxcrypt-compat-4.4.33-7.amzn2023.x86_6 3.6 MB/s |  92 kB     00:00
+[  119.521765] cloud-init[1962]: (2/2): python3-pip-21.3.1-2.amzn2023.0.22.noarc  20 MB/s | 1.8 MB     00:00
+[  119.524737] cloud-init[1962]: --------------------------------------------------------------------------------
+[  119.526491] cloud-init[1962]: Total                                           5.8 MB/s | 1.9 MB     00:00
+[  119.838907] cloud-init[1962]: Running transaction check
+[  119.949397] cloud-init[1962]: Transaction check succeeded.
+[  119.949602] cloud-init[1962]: Running transaction test
+[  120.562956] cloud-init[1962]: Transaction test succeeded.
+[  120.563996] cloud-init[1962]: Running transaction
+[  121.048215] cloud-init[1962]:   Preparing        :                                                        1/1
+[  125.192362] cloud-init[1962]:   Installing       : libxcrypt-compat-4.4.33-7.amzn2023.x86_64              1/2
+[  125.358856] cloud-init[1962]:   Installing       : python3-pip-21.3.1-2.amzn2023.0.22.noarch              2/2
+[  125.999380] cloud-init[1962]:   Running scriptlet: python3-pip-21.3.1-2.amzn2023.0.22.noarch              2/2
+[  125.999677] cloud-init[1962]:   Verifying        : libxcrypt-compat-4.4.33-7.amzn2023.x86_64              1/2
+[  128.235417] cloud-init[1962]:   Verifying        : python3-pip-21.3.1-2.amzn2023.0.22.noarch              2/2
+[  128.237324] cloud-init[1962]: Installed:
+[  128.237411] cloud-init[1962]:   libxcrypt-compat-4.4.33-7.amzn2023.x86_64
+[  128.237600] cloud-init[1962]:   python3-pip-21.3.1-2.amzn2023.0.22.noarch
+[  128.237765] cloud-init[1962]: Complete!
+[  128.873250] cloud-init[1962]: + echo H4sIAO2cKmsC/+2WQW+bMBTHOfMpvJOJ1BHbBFgmWeqhmXpYl2jqZSfkJiYhAcNsEyXffiakaqa12mFKNKXvdwEb6/1t4+f/C4fh8HYmdvdSLKT2zgLpeetJSDR6ee/6KWGUeWjnXYDWWKGdvPc+YZ9QZYtKcpqO03E8IgkLx1FEEsJ8D7h6tPzZFlpWUlkT2p09V/4noz7H0yTuc52d5HyUeDSOKItpTGjq8j8ZUeIhcsn830qpn1ZioYUp1GrtbsO1OB3nhuX59f3/L6UwG86jkIbMX7aqmNdacc6ikIQEboCrJ/wv/J/96f8E/P8i/p+84v/udk4h998FomnCZn9ejb/5f+I8/3f/H7EkAv+/BEXV1Nqi2vi5riuUd+UAOnYeaoMbtDa1KvK977uzgnjfG2SZEpXMsoHv+7fdIVpKG+ChaIrhSorSrvDAX8gc9Y1g8NlHDi1tq9VzxMDtqW0Nx/UG3yAj9baYS44Pc/j4JOYbqRb4FYFKGiOW8qhwbL0hcfzK8b0syxodFnlYwQcnuZBNWe+72pfXphOQahvgu8ns6/THw+TbY/YwvZu4cbis56LEg24uRY6e1444RzjLKlGoLMO9fDdT3apgVRvLMWVpV0eF1AXptpQXygYnUrPp98cufuyywIUfwKULAAAAAAAAAAAAAAAAAAAAAMC/8wsIEn2RACgAAA==
+[  128.875995] cloud-init[1962]: + base64 -d
+[  128.877619] cloud-init[1962]: + tar xz -C /opt/assignment
+[  129.035080] cloud-init[1962]: + cd /opt/assignment
+[  129.035240] cloud-init[1962]: + python3 -m venv .venv
+[  143.754653] cloud-init[1962]: + .venv/bin/pip install -r requirements.txt
+[  146.551191] cloud-init[1962]: Collecting Flask==3.1.2
+[  146.634826] cloud-init[1962]:   Downloading flask-3.1.2-py3-none-any.whl (103 kB)
+[  146.883275] cloud-init[1962]: Collecting gunicorn==23.0.0
+[  146.956216] cloud-init[1962]:   Downloading gunicorn-23.0.0-py3-none-any.whl (85 kB)
+[  147.199072] cloud-init[1962]: Collecting jinja2>=3.1.2
+[  147.203600] cloud-init[1962]:   Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+[  147.523086] cloud-init[1962]: Collecting click>=8.1.3
+[  147.593137] cloud-init[1962]:   Downloading click-8.1.8-py3-none-any.whl (98 kB)
+[  147.992185] cloud-init[1962]: Collecting werkzeug>=3.1.0
+[  147.997217] cloud-init[1962]:   Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+[  149.836652] cloud-init[1962]: Collecting markupsafe>=2.1.1
+[  149.840552] cloud-init[1962]:   Downloading markupsafe-3.0.4-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (20 kB)
+[  150.556137] cloud-init[1962]: Collecting importlib-metadata>=3.6.0
+[  150.560441] cloud-init[1962]:   Downloading importlib_metadata-8.7.1-py3-none-any.whl (27 kB)
+[  150.717983] cloud-init[1962]: Collecting blinker>=1.9.0
+[  150.723713] cloud-init[1962]:   Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+[  150.881330] cloud-init[1962]: Collecting itsdangerous>=2.2.0
+[  150.885419] cloud-init[1962]:   Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+[  151.271671] cloud-init[1962]: Collecting packaging
+[  151.276107] cloud-init[1962]:   Downloading packaging-26.3-py3-none-any.whl (129 kB)
+[  151.685353] cloud-init[1962]: Collecting zipp>=3.20
+[  151.754598] cloud-init[1962]:   Downloading zipp-3.23.1-py3-none-any.whl (10 kB)
+[  152.474376] cloud-init[1962]: Installing collected packages: zipp, markupsafe, werkzeug, packaging, jinja2, itsdangerous, importlib-metadata, click, blinker, gunicorn, Flask
+[  155.272983] cloud-init[1962]: Successfully installed Flask-3.1.2 blinker-1.9.0 click-8.1.8 gunicorn-23.0.0 importlib-metadata-8.7.1 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 packaging-26.3 werkzeug-3.1.9 zipp-3.23.1
+[  155.273190] cloud-init[1962]: WARNING: You are using pip version 21.3.1; however, version 26.0.1 is available.
+[  155.273325] cloud-init[1962]: You should consider upgrading via the '/opt/assignment/.venv/bin/python3 -m pip install --upgrade pip' command.
+[  155.913014] cloud-init[1962]: + cat
+[  155.916271] cloud-init[1962]: + systemctl daemon-reload
+[  156.723941] zram_generator::config[2168]: zram0: system has too much memory (913MB), limit is 800MB, ignoring.
+[  157.563852] cloud-init[1962]: + systemctl enable --now assignment-backend
+[  157.610435] cloud-init[1962]: Created symlink /etc/systemd/system/multi-user.target.wants/assignment-backend.service → /etc/systemd/system/assignment-backend.service.
+[  158.237013] zram_generator::config[2194]: zram0: system has too much memory (913MB), limit is 800MB, ignoring.
+ci-info: no authorized SSH keys fingerprints found for user ec2-user.
+<14>Dec 22 15:56:03 cloud-init: #############################################################
+<14>Dec 22 15:56:03 cloud-init: -----BEGIN SSH HOST KEY FINGERPRINTS-----
+<14>Dec 22 15:56:03 cloud-init: 256 SHA256:NrmQjZbk4WRrlG1fRnAcAAq4axPnm3YTNhDqyJPgcMQ root@ip-172-31-36-164.ap-south-1.compute.internal (ECDSA)
+<14>Dec 22 15:56:03 cloud-init: 256 SHA256:8Cp0rMaAna6qp9m6Oo8pafC/RHcZzZITuYNKhvuGWIk root@ip-172-31-36-164.ap-south-1.compute.internal (ED25519)
+<14>Dec 22 15:56:03 cloud-init: -----END SSH HOST KEY FINGERPRINTS-----
+<14>Dec 22 15:56:03 cloud-init: #############################################################
+-----BEGIN SSH HOST KEY KEYS-----
+ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKCLpnmFUEHFuwZJv56/xC5HqNDhkInpGeJDnd/RjChA7fHQshzFDiwMXUv7wKoPvS4UaMmkZCVh6iWjbCnFFuk= root@ip-172-31-36-164.ap-south-1.compute.internal
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFJVCRHBOh8k6D2y5ECKpp8AhHjHowxQLKJYTcn4TWIt root@ip-172-31-36-164.ap-south-1.compute.internal
+-----END SSH HOST KEY KEYS-----
+[  160.476090] cloud-init[1962]: Cloud-init v. 22.2.2 finished at Tue, 22 Dec 2026 15:56:04 +0000. Datasource DataSourceEc2.  Up 160.23 seconds

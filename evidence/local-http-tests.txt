@@ -1,0 +1,8 @@
+PASS /
+PASS /style.css
+PASS /app.js
+PASS /health
+PASS /api/health
+PASS /api/message
+PASS backend stopped: frontend returns HTTP 502 with error JSON
+All 7 local HTTP checks passed. Test services stopped. No AWS resources used.

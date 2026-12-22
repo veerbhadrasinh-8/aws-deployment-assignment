@@ -1,0 +1,32 @@
+{
+  "url": "http://13.206.185.187:3000",
+  "mode": "ecs-fargate",
+  "timestamp": "2026-12-22T15:58:46.571Z",
+  "checks": [
+    {
+      "route": "/health",
+      "status": 200,
+      "body": {
+        "status": "ok",
+        "service": "express-frontend"
+      }
+    },
+    {
+      "route": "/api/health",
+      "status": 200,
+      "body": {
+        "service": "flask-backend",
+        "status": "ok"
+      }
+    },
+    {
+      "route": "/api/message",
+      "status": 200,
+      "body": {
+        "deployment": "ecs-fargate",
+        "message": "Hello from Flask!"
+      }
+    }
+  ],
+  "browser": "Chrome: live response and refresh button verified"
+}

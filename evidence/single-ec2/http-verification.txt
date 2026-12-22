@@ -1,0 +1,13 @@
+Captured at 2026-12-22T15:49:32.626986+00:00
+$ curl -i http://3.108.221.170/
+HTTP 200
+(HTML page served successfully)
+$ curl -i http://3.108.221.170/health
+HTTP 200
+{"status":"ok","service":"express-frontend"}
+$ curl -i http://3.108.221.170/api/health
+HTTP 200
+{"service":"flask-backend","status":"ok"}
+$ curl -i http://3.108.221.170/api/message
+HTTP 200
+{"deployment":"single-ec2","message":"Hello from Flask!"}

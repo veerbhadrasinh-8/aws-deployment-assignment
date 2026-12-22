@@ -1,0 +1,17 @@
+[
+  {
+    "Id": "i-02327201c92a1f332",
+    "State": "stopped",
+    "Type": "t3.micro"
+  },
+  {
+    "Id": "i-047c2f813ce21fc63",
+    "State": "stopped",
+    "Type": "t3.micro"
+  },
+  {
+    "Id": "i-0900160fd7cf43ece",
+    "State": "stopped",
+    "Type": "t3.micro"
+  }
+]

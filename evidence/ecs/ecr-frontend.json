@@ -1,0 +1,38 @@
+{
+  "imageDetails": [
+    {
+      "registryId": "967119056976",
+      "repositoryName": "assignment-frontend",
+      "imageDigest": "sha256:7a69e5fa9296bb9839cba1c245a8e9ab62c00890c207178c12b7bf72ae94045b",
+      "imageSizeInBytes": 1276,
+      "imagePushedAt": "2026-12-22T21:26:23.925000+05:30",
+      "imageManifestMediaType": "application/vnd.oci.image.manifest.v1+json",
+      "artifactMediaType": "application/vnd.oci.image.config.v1+json",
+      "imageStatus": "ACTIVE"
+    },
+    {
+      "registryId": "967119056976",
+      "repositoryName": "assignment-frontend",
+      "imageDigest": "sha256:4aec7d8b80771cf4fcf4107178145c32ef80fd9b5d502455f7e65f02a9f99874",
+      "imageSizeInBytes": 81215771,
+      "imagePushedAt": "2026-12-22T21:26:23.929000+05:30",
+      "imageManifestMediaType": "application/vnd.oci.image.manifest.v1+json",
+      "artifactMediaType": "application/vnd.oci.image.config.v1+json",
+      "lastRecordedPullTime": "2026-12-22T21:27:07.060000+05:30",
+      "imageStatus": "ACTIVE"
+    },
+    {
+      "registryId": "967119056976",
+      "repositoryName": "assignment-frontend",
+      "imageDigest": "sha256:fbc06281dd253f507f865b646ef997e64b757b05d7acf7b6ae407dc6bba0901f",
+      "imageTags": [
+        "submission"
+      ],
+      "imageSizeInBytes": 81215771,
+      "imagePushedAt": "2026-12-22T21:26:24.153000+05:30",
+      "imageManifestMediaType": "application/vnd.oci.image.index.v1+json",
+      "lastRecordedPullTime": "2026-12-22T21:27:06.994000+05:30",
+      "imageStatus": "ACTIVE"
+    }
+  ]
+}

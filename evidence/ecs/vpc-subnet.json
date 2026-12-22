@@ -1,0 +1,30 @@
+{
+  "Subnets": [
+    {
+      "AvailabilityZoneId": "aps1-az1",
+      "MapCustomerOwnedIpOnLaunch": false,
+      "OwnerId": "967119056976",
+      "AssignIpv6AddressOnCreation": false,
+      "Ipv6CidrBlockAssociationSet": [],
+      "SubnetArn": "arn:aws:ec2:ap-south-1:967119056976:subnet/subnet-060f6338f1584a5e8",
+      "EnableDns64": false,
+      "Ipv6Native": false,
+      "PrivateDnsNameOptionsOnLaunch": {
+        "HostnameType": "ip-name",
+        "EnableResourceNameDnsARecord": false,
+        "EnableResourceNameDnsAAAARecord": false
+      },
+      "BlockPublicAccessStates": {
+        "InternetGatewayBlockMode": "off"
+      },
+      "SubnetId": "subnet-060f6338f1584a5e8",
+      "State": "available",
+      "VpcId": "vpc-0160673344647fd6c",
+      "CidrBlock": "172.31.32.0/20",
+      "AvailableIpAddressCount": 4087,
+      "AvailabilityZone": "ap-south-1a",
+      "DefaultForAz": true,
+      "MapPublicIpOnLaunch": true
+    }
+  ]
+}
